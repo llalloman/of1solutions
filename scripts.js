@@ -1,3 +1,5 @@
+document.documentElement.classList.add('has-js');
+
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.site-nav');
 const header = document.querySelector('.site-header');
@@ -31,6 +33,40 @@ if (header) {
   const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 15);
   window.addEventListener('scroll', updateHeader, { passive: true });
   updateHeader();
+}
+
+const productExplorer = document.querySelector('[data-product-explorer]');
+if (productExplorer) {
+  const tabs = Array.from(productExplorer.querySelectorAll('[data-product-tab]'));
+  const panels = Array.from(productExplorer.querySelectorAll('[data-product-panel]'));
+  function activateProduct(tab, focus = false) {
+    const key = tab.dataset.productTab;
+    tabs.forEach(item => {
+      const active = item === tab;
+      item.setAttribute('aria-selected', String(active));
+      item.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach(panel => {
+      const active = panel.dataset.productPanel === key;
+      panel.classList.toggle('is-active', active);
+      panel.hidden = !active;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateProduct(tab));
+    tab.addEventListener('keydown', event => {
+      let next = index;
+      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      activateProduct(tabs[next], true);
+    });
+  });
+  activateProduct(tabs[0]);
 }
 
 document.querySelectorAll('[data-year]').forEach(node => {

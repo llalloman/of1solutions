@@ -4,7 +4,7 @@ Sitio estático en HTML, CSS y JavaScript para Cloudflare. No requiere compilaci
 
 ## Páginas
 
-- `index.html`: portada, soluciones, metodología, equipo y contacto.
+- `index.html`: portada, servicios, explorador interactivo de productos, metodología, equipo y contacto.
 - `erp.html`: FacturaOF1 ERP.
 - `software.html`: desarrollo de software empresarial.
 - `ia.html`: IA y automatización.
@@ -24,7 +24,7 @@ Abrir `http://localhost:8000`.
 
 ## Contacto
 
-El formulario de la portada envía a Formspree mediante el endpoint configurado en `scripts.js`. Antes de publicar cambios en el formulario, verificar el endpoint, destinatario, protección contra spam y recepción real de una consulta de prueba. Los enlaces de correo y WhatsApp ofrecen canales alternativos.
+El formulario de la portada envía a Formspree mediante el endpoint configurado en `index.html`; `scripts.js` gestiona el envío y la respuesta visible. Antes de publicar cambios en el formulario, verificar el endpoint, destinatario, protección contra spam y recepción real de una consulta de prueba. Los enlaces de correo y WhatsApp ofrecen canales alternativos.
 
 ## Publicación
 
