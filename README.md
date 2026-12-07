@@ -9,8 +9,10 @@ Sitio estático en HTML, CSS y JavaScript para Cloudflare. No requiere compilaci
 - `software.html`: desarrollo de software empresarial.
 - `ia.html`: IA y automatización.
 - `firma-electronica.html`: vigencias y precios de firma electrónica.
+- `firmador.html`: OF1 Firmador y una vista real del producto.
+- `ligas.html`: Sistema de Ligas Barriales y portal deportivo.
 
-Los estilos compartidos están en `styles.css` y las interacciones en `scripts.js`. Las imágenes de marca y la fotografía del equipo están en `assets/`.
+Los estilos compartidos están en `styles.css` y las interacciones en `scripts.js`. Las imágenes de marca, las capturas de producto y la fotografía de Walter están en `assets/`.
 
 ## Vista local
 
@@ -31,5 +33,5 @@ El proyecto conserva `wrangler.toml` para Cloudflare. El contenido publicable es
 ## Contenido por confirmar
 
 - Vigencias y precios de firma electrónica en `firma-electronica.html`.
-- Datos, fotos y cargos de otros socios antes de incorporarlos.
+- Fotos de los demás integrantes antes de incorporarlas. Los nombres y especialidades visibles proceden de los datos ya publicados en la rama remota.
 - Casos de éxito reales y resultados verificables cuando estén disponibles.

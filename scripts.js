@@ -55,6 +55,11 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
 
 const form = document.getElementById('contact-form');
 if (form) {
+  const requestedInterest = new URLSearchParams(window.location.search).get('interest');
+  const interestSelect = form.querySelector('#interest');
+  if (requestedInterest && Array.from(interestSelect.options).some(option => option.value === requestedInterest)) {
+    interestSelect.value = requestedInterest;
+  }
   const feedback = document.getElementById('form-feedback');
   const submit = form.querySelector('button[type="submit"]');
   form.addEventListener('submit', async event => {
@@ -65,7 +70,7 @@ if (form) {
     feedback.textContent = '';
     feedback.removeAttribute('data-state');
     try {
-      const response = await fetch('https://formspree.io/f/xeeqjbyd', {
+      const response = await fetch(form.action, {
         method: 'POST',
         body: new FormData(form),
         headers: { Accept: 'application/json' }
