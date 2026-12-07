@@ -1,369 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="OF1 Solutions desarrolla software a medida, ERP, automatización, inteligencia artificial, facturación electrónica y firma electrónica para empresas en Ecuador.">
-    <meta name="keywords" content="Desarrollo de software Ecuador, Empresa de software Ecuador, ERP Ecuador, Facturación electrónica Ecuador, Firma electrónica Ecuador, Automatización empresarial Ecuador, Inteligencia artificial para empresas Ecuador">
-    <meta name="author" content="OF1 Solutions">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="OF1 Solutions - Desarrollo de software, IA, automatización y ERP en Ecuador">
-    <meta property="og:description" content="Soluciones tecnológicas para empresas: software a medida, inteligencia artificial, automatización, ERP, facturación electrónica y firma electrónica.">
-    <title>OF1 Solutions | Desarrollo de Software, IA, Automatización y ERP en Ecuador</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OF1 Solutions desarrolla software a medida, ERP e integraciones con IA para empresas en Ecuador. Conectamos procesos, datos y personas.">
+  <meta name="theme-color" content="#081b33">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OF1 Solutions | Tecnología que hace avanzar tu empresa">
+  <meta property="og:description" content="Software empresarial, FacturaOF1 ERP e IA aplicada a procesos reales de negocio en Ecuador.">
+  <meta property="og:image" content="https://of1solutions.com/assets/logo-completo.png">
+  <title>OF1 Solutions | Software empresarial, ERP e IA en Ecuador</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
 </head>
 <body>
-    <header class="header" id="header">
-        <div class="container header__container">
-            <div class="header__logo">
-                <a href="#inicio">
-                    <img src="assets/logo.png" alt="OF1 Solutions" class="logo-image">
-                </a>
-            </div>
-            <nav class="nav" id="nav">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="#inicio" class="nav__link">Inicio</a></li>
-                    <li class="nav__item"><a href="#servicios" class="nav__link">Soluciones</a></li>
-                    <li class="nav__item"><a href="#erp" class="nav__link">ERP</a></li>
-                    <li class="nav__item"><a href="#software" class="nav__link">Software</a></li>
-                    <li class="nav__item"><a href="#ia" class="nav__link">IA</a></li>
-                    <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
-                </ul>
-            </nav>
-            <a href="#contacto" class="btn btn--primary btn--header">Solicitar asesoría</a>
-            <button class="nav__toggle" id="navToggle" aria-label="Abrir navegación">
-                <span class="nav__toggle-icon"></span>
-            </button>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OF1 Solutions, inicio">
+        <img src="assets/logo-completo.png" alt="OF1 Solutions" width="280" height="200">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#metodo">Cómo trabajamos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a class="nav-contact" href="#contacto">Hablemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-line"></span> Tecnología empresarial en Ecuador</p>
+          <h1>Haz que tu tecnología trabaje <em>para tu negocio.</em></h1>
+          <p class="hero-lead">Diseñamos software, conectamos procesos y aplicamos IA donde genera valor. De la idea a la operación, con un equipo que entiende tu empresa.</p>
+          <div class="hero-actions">
+            <a class="button button--accent" href="#contacto">Hablemos de tu proyecto</a>
+            <a class="text-link text-link--light" href="#soluciones">Explorar soluciones <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-foot">
+            <span>Software a medida</span><span>FacturaOF1 ERP</span><span>IA y automatización</span>
+          </div>
         </div>
-    </header>
-
-    <main>
-        <section class="hero hero--corporate" id="inicio">
-            <div class="container hero__container">
-                <div class="hero__content">
-                    <div class="hero__badge">
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
-                            <circle cx="8" cy="8" r="7" stroke-width="2"/>
-                            <path d="M5 8l2 2 4-4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span>Empresa tecnológica ecuatoriana para transformación digital B2B</span>
-                    </div>
-                    <h1 class="hero__title">Desarrollamos soluciones tecnológicas que impulsan el crecimiento de tu empresa.</h1>
-                    <p class="hero__subtitle">Software a medida, Inteligencia Artificial, Automatización, ERP y Facturación Electrónica para negocios en Ecuador.</p>
-                    <div class="hero__cta">
-                        <a href="#contacto" class="btn btn--primary btn--large">
-                            <span>Solicitar Asesoría</span>
-                        </a>
-                        <a href="https://wa.me/593991840854?text=Hola,%20quiero%20agendar%20una%20reuni%C3%B3n%20con%20OF1%20Solutions" target="_blank" rel="noopener" class="btn btn--secondary btn--large">
-                            <span>Agendar Reunión</span>
-                        </a>
-                        <a href="https://facturaof1.of1solutions.com/solicitar-firma-electronica" target="_blank" rel="noopener" class="btn btn--secondary btn--large">
-                            <span>Obtén tu Firma Electrónica</span>
-                        </a>
-                    </div>
-                    <div class="hero__stats">
-                        <div class="stat-item">
-                            <div class="stat-number">16+</div>
-                            <div class="stat-label">Años de experiencia tecnológica</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">4</div>
-                            <div class="stat-label">Líneas de solución empresarial</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">EC</div>
-                            <div class="stat-label">Soluciones adaptadas a Ecuador</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero__image">
-                    <div class="tech-panel" aria-label="Ecosistema tecnológico OF1 Solutions">
-                        <div class="tech-panel__header">
-                            <span>OF1 Solutions</span>
-                            <strong>Digital Business Stack</strong>
-                        </div>
-                        <div class="tech-panel__grid">
-                            <div><span>Software</span><strong>Sistemas empresariales</strong></div>
-                            <div><span>IA</span><strong>Automatización inteligente</strong></div>
-                            <div><span>ERP</span><strong>FacturaOF1 ERP</strong></div>
-                            <div><span>BI</span><strong>Dashboards y reportes</strong></div>
-                        </div>
-                        <div class="tech-panel__flow">
-                            <span>Procesos</span>
-                            <span>Integraciones</span>
-                            <span>Datos</span>
-                            <span>Decisiones</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="services" id="servicios">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">¿Qué hacemos?</h2>
-                    <p class="section-subtitle">Un ecosistema de servicios y productos para digitalizar, automatizar y escalar empresas.</p>
-                </div>
-                <div class="services__grid solution-grid">
-                    <a href="#software" class="service-card solution-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="16 18 22 12 16 6" stroke-width="2" stroke-linecap="round"/><polyline points="8 6 2 12 8 18" stroke-width="2" stroke-linecap="round"/></svg></div>
-                        <h3 class="service-card__title">Desarrollo de Software</h3>
-                        <p class="service-card__description">Sistemas empresariales, portales, integraciones y plataformas a medida.</p>
-                    </a>
-                    <a href="#ia" class="service-card solution-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke-width="2"/></svg></div>
-                        <h3 class="service-card__title">Inteligencia Artificial</h3>
-                        <p class="service-card__description">Chatbots, asistentes, análisis de datos y automatización con IA.</p>
-                    </a>
-                    <a href="#ia" class="service-card solution-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M13 2L3 14h8l-1 8 11-14h-8l0-6z" stroke-width="2" stroke-linejoin="round"/></svg></div>
-                        <h3 class="service-card__title">Automatización de Procesos</h3>
-                        <p class="service-card__description">Flujos operativos, documentos, WhatsApp, alertas e integraciones.</p>
-                    </a>
-                    <a href="#software" class="service-card solution-card">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="7" y="2" width="10" height="20" rx="2" stroke-width="2"/><path d="M11 18h2" stroke-width="2" stroke-linecap="round"/></svg></div>
-                        <h3 class="service-card__title">Aplicaciones Móviles</h3>
-                        <p class="service-card__description">Apps para clientes, equipos comerciales, operaciones y servicios.</p>
-                    </a>
-                    <a href="#erp" class="service-card solution-card solution-card--featured">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4z" stroke-width="2"/><path d="M3.3 7L12 12l8.7-5" stroke-width="2"/></svg></div>
-                        <h3 class="service-card__title">FacturaOF1 ERP</h3>
-                        <p class="service-card__description">ERP con facturación electrónica SRI, POS, inventario, cartera y reportes.</p>
-                    </a>
-                    <a href="https://facturaof1.of1solutions.com/solicitar-firma-electronica" target="_blank" rel="noopener" class="service-card solution-card solution-card--secondary">
-                        <div class="service-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5" stroke-width="2" stroke-linecap="round"/><path d="M4 21h16" stroke-width="2" stroke-linecap="round"/></svg></div>
-                        <h3 class="service-card__title">Obtén tu Firma Electrónica</h3>
-                        <p class="service-card__description">Solicitud de firmas electrónicas integrada al flujo de FacturaOF1 ERP.</p>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="product product--erp" id="erp">
-            <div class="container">
-                <div class="split-section">
-                    <div>
-                        <span class="section-kicker">FacturaOF1 ERP</span>
-                        <h2 class="section-title section-title--left">Controla tu negocio desde una sola plataforma</h2>
-                        <p class="section-subtitle section-subtitle--left">FacturaOF1 ERP integra operación, ventas, inventario y facturación electrónica SRI para empresas que necesitan control y visibilidad.</p>
-                        <div class="feature-cloud">
-                            <span>Facturación Electrónica SRI</span>
-                            <span>POS</span>
-                            <span>Inventario</span>
-                            <span>Clientes</span>
-                            <span>Cartera</span>
-                            <span>Compras</span>
-                            <span>Reportes</span>
-                            <span>Dashboard Gerencial</span>
-                            <span>Solicitud de Firma Electrónica</span>
-                        </div>
-                        <div class="product-actions">
-                            <a href="https://facturaof1.of1solutions.com/" target="_blank" rel="noopener" class="btn btn--cyan btn--large">Solicitar Demostración</a>
-                            <a href="https://facturaof1.of1solutions.com/solicitar-firma-electronica" target="_blank" rel="noopener" class="btn btn--outline-white btn--large">Obtén tu Firma Electrónica</a>
-                        </div>
-                    </div>
-                    <div class="erp-card">
-                        <div class="erp-card__top">
-                            <strong>Dashboard Gerencial</strong>
-                            <span>FacturaOF1 ERP</span>
-                        </div>
-                        <div class="erp-card__metrics">
-                            <div><span>Ventas</span><strong>$18.4k</strong></div>
-                            <div><span>Facturas</span><strong>326</strong></div>
-                            <div><span>Stock crítico</span><strong>12</strong></div>
-                        </div>
-                        <div class="erp-card__bars">
-                            <span style="height: 45%"></span>
-                            <span style="height: 70%"></span>
-                            <span style="height: 52%"></span>
-                            <span style="height: 86%"></span>
-                            <span style="height: 64%"></span>
-                            <span style="height: 92%"></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="signature-pricing" id="firma-electronica">
-            <div class="container">
-                <div class="signature-pricing__layout">
-                    <div class="signature-pricing__intro">
-                        <span class="section-kicker">Firma electrónica</span>
-                        <h2 class="section-title section-title--left">Obtén tu Firma Electrónica con precio final claro</h2>
-                        <p class="section-subtitle section-subtitle--left">Elige la vigencia que necesitas y completa tu solicitud desde FacturaOF1. Los valores mostrados ya incluyen IVA para que sepas exactamente cuánto pagar.</p>
-                        <div class="signature-pricing__badges">
-                            <span>Persona Natural</span>
-                            <span>Representante Legal</span>
-                            <span>Miembro de Empresa</span>
-                        </div>
-                        <a href="https://facturaof1.of1solutions.com/solicitar-firma-electronica" target="_blank" rel="noopener" class="btn btn--primary btn--large">Solicitar firma electrónica</a>
-                    </div>
-                    <div class="signature-price-card" aria-label="Precios de firma electrónica con IVA incluido">
-                        <div class="signature-price-card__head">
-                            <strong>Precios finales</strong>
-                            <span>IVA incluido</span>
-                        </div>
-                        <div class="signature-price-grid">
-                            <div><span>7 o 15 días</span><strong>$8.00</strong></div>
-                            <div><span>30 días</span><strong>$9.00</strong></div>
-                            <div><span>1 año</span><strong>$21.00</strong></div>
-                            <div><span>2 años</span><strong>$32.00</strong></div>
-                            <div><span>3 años</span><strong>$43.00</strong></div>
-                            <div><span>4 años</span><strong>$53.00</strong></div>
-                            <div><span>5 años</span><strong>$62.00</strong></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block" id="software">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-kicker">Desarrollo de software</span>
-                    <h2 class="section-title">Soluciones a medida para procesos reales de negocio</h2>
-                    <p class="section-subtitle">Diseñamos y construimos sistemas que se adaptan a la operación de tu empresa, no al revés.</p>
-                </div>
-                <div class="capability-grid">
-                    <div class="capability-card"><h3>Sistemas empresariales</h3><p>Plataformas internas para ventas, operaciones, logística, finanzas y gestión administrativa.</p></div>
-                    <div class="capability-card"><h3>Portales web</h3><p>Experiencias digitales para clientes, proveedores, equipos comerciales y procesos de autoservicio.</p></div>
-                    <div class="capability-card"><h3>Aplicaciones móviles</h3><p>Apps para operación en campo, atención al cliente, seguimiento y captura de información.</p></div>
-                    <div class="capability-card"><h3>Integraciones</h3><p>Conectamos sistemas, APIs, ERP, facturación, WhatsApp, pasarelas de pago y bases de datos.</p></div>
-                    <div class="capability-card"><h3>Dashboards</h3><p>Paneles para monitorear indicadores, ventas, productividad, cartera e información gerencial.</p></div>
-                    <div class="capability-card"><h3>Soluciones a medida</h3><p>Producto digital, SaaS interno o automatización específica para tu modelo operativo.</p></div>
-                </div>
-                <div class="center-cta">
-                    <a href="#form-software" class="btn btn--primary btn--large">Cuéntanos tu proyecto</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block section-block--tinted" id="ia">
-            <div class="container">
-                <div class="split-section split-section--reverse">
-                    <div class="automation-panel">
-                        <div>Chatbot empresarial <span>WhatsApp / Web</span></div>
-                        <div>Automatización documental <span>Procesos internos</span></div>
-                        <div>Dashboard inteligente <span>Datos para decidir</span></div>
-                        <div>Atención al cliente con IA <span>Respuesta y seguimiento</span></div>
-                    </div>
-                    <div>
-                        <span class="section-kicker">IA y automatización</span>
-                        <h2 class="section-title section-title--left">Automatiza tareas, responde más rápido y toma mejores decisiones</h2>
-                        <p class="section-subtitle section-subtitle--left">Implementamos inteligencia artificial donde tiene impacto operativo: atención, documentos, flujos repetitivos, análisis y reportes.</p>
-                        <ul class="check-list">
-                            <li>Chatbots empresariales.</li>
-                            <li>Automatización de procesos.</li>
-                            <li>IA para atención al cliente.</li>
-                            <li>Integración con WhatsApp.</li>
-                            <li>Automatización documental.</li>
-                            <li>Dashboards inteligentes.</li>
-                        </ul>
-                        <a href="#form-software" class="btn btn--primary btn--large">Solicitar propuesta</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="why-section" id="nosotros">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Por qué OF1 Solutions</h2>
-                    <p class="section-subtitle">Experiencia técnica, criterio de negocio y soluciones preparadas para el mercado ecuatoriano.</p>
-                </div>
-                <div class="why-grid">
-                    <div><strong>Experiencia tecnológica</strong><span>Trayectoria en desarrollo, operación e implementación de software.</span></div>
-                    <div><strong>Desarrollo personalizado</strong><span>Soluciones ajustadas a procesos, roles y objetivos de negocio.</span></div>
-                    <div><strong>Soluciones para Ecuador</strong><span>Facturación electrónica, contexto tributario y necesidades locales.</span></div>
-                    <div><strong>Soporte especializado</strong><span>Acompañamiento técnico y funcional para equipos empresariales.</span></div>
-                    <div><strong>Escalabilidad</strong><span>Arquitecturas preparadas para crecer con usuarios, datos y procesos.</span></div>
-                    <div><strong>Integraciones empresariales</strong><span>Conexión entre sistemas, canales, datos y automatizaciones.</span></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="lead-section" id="contacto">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Hablemos de tu necesidad tecnológica</h2>
-                    <p class="section-subtitle">Selecciona el formulario que mejor se ajusta a tu interés. Todos llegan al equipo de OF1 Solutions para seguimiento comercial.</p>
-                </div>
-                <div class="lead-grid">
-                    <form class="lead-form" id="form-erp">
-                        <h3>Solicitar demostración ERP</h3>
-                        <input type="hidden" name="tipo_interes" value="Demostración ERP">
-                        <label>Nombre *<input type="text" name="name" required></label>
-                        <label>Empresa *<input type="text" name="company" required></label>
-                        <label>Correo *<input type="email" name="email" required></label>
-                        <label>Teléfono *<input type="tel" name="phone" required></label>
-                        <label>Tipo de interés<select name="interest" required><option value="ERP Ecuador">ERP Ecuador</option><option value="Facturación electrónica Ecuador">Facturación electrónica Ecuador</option><option value="Firma electrónica Ecuador">Firma electrónica Ecuador</option></select></label>
-                        <textarea name="message" rows="3" required>Quiero solicitar una demostración de FacturaOF1 ERP o información sobre firma electrónica desde la plataforma.</textarea>
-                        <button type="submit" class="btn btn--primary btn--full">Solicitar demostración</button>
-                    </form>
-                    <form class="lead-form" id="form-software">
-                        <h3>Solicitar desarrollo de software</h3>
-                        <input type="hidden" name="tipo_interes" value="Desarrollo de software">
-                        <label>Nombre *<input type="text" name="name" required></label>
-                        <label>Empresa *<input type="text" name="company" required></label>
-                        <label>Correo *<input type="email" name="email" required></label>
-                        <label>Teléfono *<input type="tel" name="phone" required></label>
-                        <label>Tipo de interés<select name="interest" required><option value="Desarrollo de software Ecuador">Desarrollo de software Ecuador</option><option value="Aplicaciones móviles">Aplicaciones móviles</option><option value="Integraciones empresariales">Integraciones empresariales</option></select></label>
-                        <textarea name="message" rows="3" required>Quiero conversar sobre un proyecto de software a medida.</textarea>
-                        <button type="submit" class="btn btn--primary btn--full">Solicitar propuesta</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <div class="footer__logo">
-                    <img src="assets/logo-light.png" alt="OF1 Solutions" class="footer__logo-image">
-                    <p class="footer__tagline">Tecnología empresarial para crecer, automatizar y decidir mejor.</p>
-                    <p class="footer__description">Desarrollo de software, IA, automatización, ERP, facturación electrónica y firma electrónica para empresas en Ecuador.</p>
-                </div>
-                <div class="footer__links">
-                    <h4 class="footer__title">Soluciones</h4>
-                    <ul class="footer__list">
-                        <li><a href="#software">Desarrollo de Software</a></li>
-                        <li><a href="#ia">IA y Automatización</a></li>
-                        <li><a href="#erp">FacturaOF1 ERP</a></li>
-                        <li><a href="https://facturaof1.of1solutions.com/solicitar-firma-electronica" target="_blank" rel="noopener">Obtén tu Firma Electrónica</a></li>
-                    </ul>
-                </div>
-                <div class="footer__links">
-                    <h4 class="footer__title">Contacto</h4>
-                    <ul class="footer__list">
-                        <li><a href="mailto:info@of1solutions.com">info@of1solutions.com</a></li>
-                        <li><a href="https://wa.me/593991840854" target="_blank" rel="noopener">+593 99 184 0854</a></li>
-                        <li><a href="https://www.linkedin.com/in/walter-molina-c" target="_blank" rel="noopener">LinkedIn</a></li>
-                    </ul>
-                </div>
-                <div class="footer__links">
-                    <h4 class="footer__title">SEO</h4>
-                    <p class="footer__description">Empresa de software en Ecuador especializada en ERP, automatización empresarial e inteligencia artificial para empresas.</p>
-                </div>
-            </div>
-            <div class="footer__bottom">
-                <p class="footer__copyright">© 2026 OF1 Solutions S.A.S. Todos los derechos reservados. Quito, Ecuador.</p>
-            </div>
+        <div class="hero-visual" role="img" aria-label="Diagrama ilustrativo de procesos, datos y decisiones conectados">
+          <div class="visual-orbit visual-orbit--one"></div>
+          <div class="visual-orbit visual-orbit--two"></div>
+          <div class="visual-core">
+            <span class="visual-core__mark">OF1</span>
+            <strong>Un negocio<br>conectado</strong>
+          </div>
+          <div class="visual-node visual-node--top"><span class="node-icon">01</span><span>Procesos<small>menos tareas manuales</small></span></div>
+          <div class="visual-node visual-node--right"><span class="node-icon">02</span><span>Datos<small>visibilidad real</small></span></div>
+          <div class="visual-node visual-node--bottom"><span class="node-icon">03</span><span>Decisiones<small>más claridad</small></span></div>
+          <p class="visual-caption">Estrategia · Desarrollo · Acompañamiento</p>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <a href="https://wa.me/593991840854?text=Hola,%20estoy%20interesado%20en%20las%20soluciones%20tecnol%C3%B3gicas%20de%20OF1%20Solutions" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24" class="whatsapp-icon">
-            <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-        </svg>
-    </a>
+    <section class="intro-strip">
+      <div class="container intro-strip__inner">
+        <p>La tecnología aporta más cuando responde a un proceso concreto.</p>
+        <span>Por eso empezamos por entender cómo funciona tu empresa.</span>
+      </div>
+    </section>
 
-    <script src="scripts.js"></script>
+    <section class="section section--solutions" id="soluciones">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><p class="eyebrow">Lo que hacemos</p><h2>Soluciones para operar mejor y crecer con control.</h2></div>
+          <p>Desde una plataforma empresarial hasta una integración específica: elegimos la solución según tu necesidad, no según una plantilla.</p>
+        </div>
+        <div class="solution-grid">
+          <article class="solution-card solution-card--erp" data-reveal>
+            <div class="solution-card__top"><span class="solution-icon" aria-hidden="true">▦</span><span class="solution-tag">Producto propio</span></div>
+            <h3>FacturaOF1 ERP</h3>
+            <p>Ventas, inventario, cartera y facturación electrónica SRI en un mismo flujo de trabajo.</p>
+            <a href="erp.html" aria-label="Conocer FacturaOF1 ERP">Conocer la plataforma <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="solution-card" data-reveal>
+            <div class="solution-card__top"><span class="solution-icon" aria-hidden="true">⌘</span><span class="solution-tag">A tu medida</span></div>
+            <h3>Software empresarial</h3>
+            <p>Portales, aplicaciones e integraciones diseñados para la forma en que trabaja tu equipo.</p>
+            <a href="software.html" aria-label="Conocer desarrollo de software empresarial">Explorar desarrollo <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="solution-card" data-reveal>
+            <div class="solution-card__top"><span class="solution-icon" aria-hidden="true">✳</span><span class="solution-tag">Aplicación práctica</span></div>
+            <h3>IA y automatización</h3>
+            <p>Asistentes, documentos y flujos que reducen tareas repetitivas y hacen útil tu información.</p>
+            <a href="ia.html" aria-label="Conocer soluciones de inteligencia artificial y automatización">Ver posibilidades <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <div class="signature-note" data-reveal>
+          <div><span class="signature-note__icon" aria-hidden="true">✓</span><p><strong>¿Buscas firma electrónica?</strong> Consulta vigencias y precios finales en su página dedicada.</p></div>
+          <a class="text-link" href="firma-electronica.html">Ver firma electrónica <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--approach" id="metodo">
+      <div class="container approach-grid">
+        <div data-reveal>
+          <p class="eyebrow">Nuestra forma de trabajar</p>
+          <h2>Primero entendemos el problema. Después construimos la solución.</h2>
+          <p class="section-lead">Trabajamos contigo para identificar dónde se pierde tiempo, qué información falta y cómo debe funcionar la solución en la práctica.</p>
+          <a class="button button--dark" href="#contacto">Cuéntanos qué necesitas</a>
+        </div>
+        <div class="steps">
+          <div class="step" data-reveal><span>01</span><div><h3>Entender</h3><p>Revisamos objetivos, procesos y personas involucradas.</p></div></div>
+          <div class="step" data-reveal><span>02</span><div><h3>Diseñar</h3><p>Definimos una experiencia clara y una solución viable.</p></div></div>
+          <div class="step" data-reveal><span>03</span><div><h3>Implementar</h3><p>Desarrollamos, integramos y validamos con tu equipo.</p></div></div>
+          <div class="step" data-reveal><span>04</span><div><h3>Acompañar</h3><p>Ajustamos y damos soporte para que la solución siga aportando valor.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--people" id="nosotros">
+      <div class="container people-grid">
+        <div class="portrait" data-reveal>
+          <img src="assets/walter-molina.jpeg" alt="Retrato de Walter Molina, de OF1 Solutions" width="1536" height="1024" loading="lazy">
+          <div class="portrait-label"><strong>Walter Molina</strong><span>OF1 Solutions</span></div>
+        </div>
+        <div class="people-copy" data-reveal>
+          <p class="eyebrow">Conoce a OF1</p>
+          <h2>Personas reales detrás de cada solución.</h2>
+          <p>Creemos que una buena implementación empieza por escuchar. En OF1 Solutions combinamos experiencia tecnológica con atención cercana para convertir necesidades de negocio en herramientas que el equipo pueda usar cada día.</p>
+          <p>Nos interesa entender tu operación, explicar las decisiones técnicas con claridad y acompañarte cuando la solución ya está en marcha.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/walter-molina-c" target="_blank" rel="noopener noreferrer">Conectar con Walter en LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow eyebrow--light">Empecemos una conversación</p>
+          <h2>Cuéntanos qué quieres mejorar en tu empresa.</h2>
+          <p>Déjanos una idea de tu necesidad y te responderemos para conversar sobre el siguiente paso.</p>
+          <div class="contact-direct">
+            <span>También puedes escribirnos directamente</span>
+            <a href="mailto:info@of1solutions.com">info@of1solutions.com</a>
+            <a href="https://wa.me/593991840854" target="_blank" rel="noopener noreferrer">WhatsApp: +593 99 184 0854</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" data-reveal>
+          <div class="form-row">
+            <label for="name">Nombre <span aria-hidden="true">*</span><input id="name" name="name" autocomplete="name" required></label>
+            <label for="company">Empresa <span aria-hidden="true">*</span><input id="company" name="company" autocomplete="organization" required></label>
+          </div>
+          <div class="form-row">
+            <label for="email">Correo de trabajo <span aria-hidden="true">*</span><input id="email" name="email" type="email" autocomplete="email" required></label>
+            <label for="phone">Teléfono<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+          </div>
+          <label for="interest">¿En qué podemos ayudarte?
+            <select id="interest" name="interest" required>
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option value="FacturaOF1 ERP">FacturaOF1 ERP</option>
+              <option value="Software a medida">Software a medida</option>
+              <option value="IA y automatización">IA y automatización</option>
+              <option value="Otro">Otro tema</option>
+            </select>
+          </label>
+          <label for="message">Tu proyecto o necesidad <span aria-hidden="true">*</span><textarea id="message" name="message" rows="4" required placeholder="Cuéntanos brevemente qué proceso quieres mejorar"></textarea></label>
+          <input type="hidden" name="tipo_interes" value="Consulta desde el sitio OF1">
+          <button class="button button--accent button--full" type="submit">Enviar mensaje</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          <p class="form-privacy">Responderemos a tu consulta con los datos que compartas.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><strong>OF1 SOLUTIONS</strong><p>Tecnología pensada para la forma en que trabaja tu empresa.</p></div>
+      <div><h2>Soluciones</h2><a href="erp.html">FacturaOF1 ERP</a><a href="software.html">Software empresarial</a><a href="ia.html">IA y automatización</a><a href="firma-electronica.html">Firma electrónica</a></div>
+      <div><h2>Contacto</h2><a href="mailto:info@of1solutions.com">info@of1solutions.com</a><a href="https://wa.me/593991840854" target="_blank" rel="noopener noreferrer">+593 99 184 0854</a><span>Quito, Ecuador</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-year>2026</span> OF1 Solutions S.A.S.</span><a href="#inicio">Volver arriba</a></div>
+  </footer>
 </body>
 </html>
